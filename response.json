@@ -1,0 +1,8 @@
+HTTP/1.1 500 Internal Server Error
+Server: nginx
+Date: Sat, 14 Mar 2026 20:04:28 GMT
+Content-Type: application/json
+Content-Length: 35
+Connection: keep-alive
+
+{"detail":"Simulated server error"}

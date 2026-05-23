@@ -1,0 +1,21 @@
+type: array
+items:
+  type: object
+  properties:
+    id:
+      type: integer
+    name:
+      type: string
+    photo:
+      type: string
+      nullable: true
+    rating:
+      type: [number, 'null']
+    status:
+      type: string
+      enum: ['watched', 'watching']
+    review:
+      type: string
+      nullable: true
+  required: [id, name]
+  additionalProperties: false

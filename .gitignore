@@ -1,0 +1,13 @@
+venv/
+
+# Файлы созданные Python
+.idea/
+__pycache__/
+.pytest_cache/
+*.log
+
+# Переменные окружения
+.env
+
+allure-results
+allure-report
